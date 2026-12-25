@@ -69,6 +69,6 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 If you have any questions, concerns, or feedback regarding this Privacy Policy or data privacy in our Application, please contact us:
 
 - **Developer / Studio**: Nekoniii Studio
-- **Founder**: Tonicat Felidae
-- **Location**: Hue, Vietnam
+- **Founder**: Tania Feldiae
+- **Location**: Hanoi, Vietnam
 - **Email**: nekoniiistudio@gmail.com
